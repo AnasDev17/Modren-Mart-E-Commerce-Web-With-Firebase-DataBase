@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - ModernMart</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <i class="fas fa-store"></i>
+                    <span>ModernMart</span>
+                </a>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="products.html" class="nav-link active">Products</a>
+                <div class="nav-auth" id="nav-auth">
+                    <!-- <a href="customer-login.html" class="btn btn-ghost">Customer</a> -->
+                    <a href="./auth/seller.signup.html" class="btn btn-ghost"> Become A Seller</a>
+                </div>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Products Header -->
+    <section class="products-header">
+        <div class="container">
+            <h1>Discover Amazing Products</h1>
+            <p>Explore our curated collection of high-quality products from trusted sellers</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <!-- Newly Added Section -->
+        <section id="newly-added-section" class="products-section" style="display: none;">
+            <div class="section-header">
+                <h2>
+                    <i class="fas fa-fire"></i>
+                    Newly Added
+                </h2>
+                <span class="badge">Fresh Arrivals</span>
+            </div>
+            <div id="newly-added-grid" class="products-grid"></div>
+        </section>
+
+        <!-- All Products Section -->
+        <section class="products-section">
+            <div class="section-header">
+                <h2>
+                    <i class="fas fa-shopping-bag"></i>
+                    All Products
+                </h2>
+            </div>
+            <div id="products-grid" class="products-grid">
+                <!-- Loading state -->
+                <!-- <div id="loading-state" class="loading-state">
+                    <i class="fas fa-spinner fa-spin"></i>
+                    <p>Loading products...</p>
+                </div> -->
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>ModernMart</h3>
+                    <p>Your premier destination for seamless online commerce.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#">Electronics</a></li>
+                        <li><a href="#">Fashion</a></li>
+                        <li><a href="#">Home & Garden</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ModernMart. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notification Container -->
+    <div id="notification-container"></div>
+
+    <script src="js/script.js"></script>
+    <script src="./js/customer.products.js" type="module"></script>
+    <!-- <script src="js/products.js"></script> -->
+</body>
+</html>
